@@ -12,15 +12,13 @@
 
 > **コアの読書・抜粋機能は無料です。一部の高度な機能は継続開発支援のため Premium が必要です。本プラグインは 100 回以上の更新を重ねており、長期利用に適しています。ご支援ありがとうございます！**
 
-![QQ_1784327250240](https://github.com/user-attachments/assets/dc88b393-76ec-413c-b226-31ab01a7e82a)
+![Weave Reader — ページのあいだに思想のネットワークを紡ぐ](./assets/readme/01-book-atmosphere.png)
 
-![QQ20260718-070731-HD](https://github.com/user-attachments/assets/c1850008-aa57-48e1-b63f-d34a01326a53)
+![Weave Reader — コア機能：読書・マークから思想の接続まで](./assets/readme/02-core-features.png)
 
-![QQ20260718-064929-HD](https://github.com/user-attachments/assets/5fc7ff83-b8e3-498f-8233-90fbcc94198b)
+![Weave Reader — テキストのあいだに思想ネットワークを編む](./assets/readme/03-thought-network.png)
 
-![QQ_1784328028569](https://github.com/user-attachments/assets/1185b662-3f91-4dee-b552-e53e3ebcb25d)
-
-![QQ_1785812351950](https://github.com/user-attachments/assets/5c33039e-7ca4-461b-b258-972561f9789d)
+![Weave Reader — 軽量な読書ワークベンチ](./assets/readme/04-reading-workbench.png)
 
 シリーズ共通の最新ドキュメントはメイン README に集約しています：
 

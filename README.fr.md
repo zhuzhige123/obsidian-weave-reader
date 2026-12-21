@@ -12,15 +12,13 @@
 
 > **La lecture et les extraits essentiels sont gratuits. Quelques fonctions avancées nécessitent Premium pour soutenir le développement continu ; le plugin a plus de 100 versions et peut être utilisé durablement. Merci pour votre soutien !**
 
-![QQ_1784327250240](https://github.com/user-attachments/assets/dc88b393-76ec-413c-b226-31ab01a7e82a)
+![Weave Reader — weaving a network of thoughts between pages](./assets/readme/01-book-atmosphere.png)
 
-![QQ20260718-070731-HD](https://github.com/user-attachments/assets/c1850008-aa57-48e1-b63f-d34a01326a53)
+![Weave Reader — core features: from reading and marking to connecting ideas](./assets/readme/02-core-features.png)
 
-![QQ20260718-064929-HD](https://github.com/user-attachments/assets/5fc7ff83-b8e3-498f-8233-90fbcc94198b)
+![Weave Reader — weaving a thought network across texts](./assets/readme/03-thought-network.png)
 
-![QQ_1784328028569](https://github.com/user-attachments/assets/1185b662-3f91-4dee-b552-e53e3ebcb25d)
-
-![QQ_1785812351950](https://github.com/user-attachments/assets/5c33039e-7ca4-461b-b258-972561f9789d)
+![Weave Reader — lightweight reading workbench](./assets/readme/04-reading-workbench.png)
 
 La documentation à jour de la série se trouve dans le README principal :
 

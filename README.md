@@ -14,9 +14,13 @@
 
 > **核心阅读与摘录免费可用。少数进阶能力需付费解锁以支持持续开发；插件已迭代百余版，可放心长期使用！谢谢支持！**
 
-![855c94b5-37e2-4427-93b5-b8a8ac45b3a5](https://github.com/user-attachments/assets/bf74db5e-6cc3-4a4d-b92d-e6ae24923e5f)
+![Weave Reader — 在书页之间编织思想网络](./assets/readme/01-book-atmosphere.png)
 
+![Weave Reader — 核心功能：从阅读、标记到关联思想](./assets/readme/02-core-features.png)
 
+![Weave Reader — 编织文本之间的思想网络](./assets/readme/03-thought-network.png)
+
+![Weave Reader — 轻量阅读工作台](./assets/readme/04-reading-workbench.png)
 
 ---
 
@@ -220,6 +224,14 @@
 **Weave Reader** embeds reading into Obsidian’s knowledge workflow: immerse yourself in multi-format ebooks inside your vault; excerpts and thoughts can go into Markdown, Canvas, or the Weave memory system, with book anchors so notes and source text jump to each other. Typography can follow Obsidian; excerpt and bookshelf data live in your vault files—not locked inside a closed reading app.
 
 > **Core reading and excerpting are free. A few advanced features require Premium to support ongoing development; the plugin has gone through 100+ releases and is ready for long-term use. Thanks for your support!**
+
+![Weave Reader — Between pages, weave your network of ideas](./assets/readme/en-01-book-atmosphere.png)
+
+![Weave Reader — From reading to thought records](./assets/readme/en-02-reading-to-thoughts.png)
+
+![Weave Reader — Weave a network of ideas across texts](./assets/readme/en-03-thought-network.png)
+
+![Weave Reader — Lightweight reading workspace](./assets/readme/en-04-reading-workspace.png)
 
 ### Overview
 
