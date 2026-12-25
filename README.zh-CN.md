@@ -10,7 +10,7 @@
 
 **文档语言：** [简体中文](./README.md#中文文档) · [English](./README.md#english-documentation) · [繁體中文](./README.zh-TW.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [Русский](./README.ru.md) · [العربية](./README.ar.md)
 
-> **核心阅读与摘录免费可用。少数进阶能力需付费解锁以支持持续开发；插件已迭代百余版，可放心长期使用！谢谢支持！**
+> **QQ 群**：967974195 · **教程视频**：[哔哩哔哩](https://space.bilibili.com/33138636) · [小红书](https://www.xiaohongshu.com/user/profile/5c9ad1ae000000001102ca65) · **教程文档**：[官网教程](https://obsidian-weave.xyz/#tutorials-reader) · **开发者邮箱**：tutaoyuan8@outlook.com
 
 完整介绍见主文档 **[README.md](./README.md#中文文档)**（中文在前）。
 

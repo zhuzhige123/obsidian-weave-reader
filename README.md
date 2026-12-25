@@ -1,18 +1,12 @@
 # Weave Reader
 
-<p>
-<a href="https://github.com/zhuzhige123/obsidian-weave-reader/releases"><img alt="downloads" src="https://img.shields.io/github/downloads/zhuzhige123/obsidian-weave-reader/total"></a>
-<a href="https://github.com/zhuzhige123/obsidian-weave-reader/releases"><img alt="release" src="https://img.shields.io/github/v/release/zhuzhige123/obsidian-weave-reader?display_name=tag&label=release"></a>
-<a href="./LICENSE"><img alt="license" src="https://img.shields.io/github/license/zhuzhige123/obsidian-weave-reader"></a>
-<a href="https://obsidian.md/plugins?search=weave%20reader"><img alt="Obsidian Plugin" src="https://img.shields.io/badge/Obsidian-Plugin-blue?logo=obsidian&logoColor=white"></a>
-<a href="https://github.com/zhuzhige123/obsidian-weave-reader/stargazers"><img alt="stars" src="https://img.shields.io/github/stars/zhuzhige123/obsidian-weave-reader"></a>
-</p>
+[![downloads](https://img.shields.io/github/downloads/zhuzhige123/obsidian-weave-reader/total)](https://github.com/zhuzhige123/obsidian-weave-reader/releases)[![release](https://img.shields.io/github/v/release/zhuzhige123/obsidian-weave-reader?display_name=tag&label=release)](https://github.com/zhuzhige123/obsidian-weave-reader/releases)[![license](https://img.shields.io/github/license/zhuzhige123/obsidian-weave-reader)](./LICENSE)[![Obsidian Plugin](https://img.shields.io/badge/Obsidian-Plugin-blue?logo=obsidian&logoColor=white)](https://obsidian.md/plugins?search=weave%20reader)[![stars](https://img.shields.io/github/stars/zhuzhige123/obsidian-weave-reader)](https://github.com/zhuzhige123/obsidian-weave-reader/stargazers)
 
-**Weave Reader** 把阅读嵌进 Obsidian 的知识工作流：在库内沉浸阅读多格式电子书，摘录与想法可写入 Markdown、Canvas 或 Weave 记忆体系，并保留书籍锚点以便笔记与原文互相跳转。排版可跟随 Obsidian；摘录与书目数据落在库文件中，而不是锁进封闭阅读 App。
+**Weave Reader** 把阅读嵌进 Obsidian 的知识工作流：在库内沉浸阅读多格式电子书，摘录与想法可写入 Markdown、Canvas、Excalidraw 或 Weave 记忆体系，并保留书籍锚点以便笔记与原文互相跳转。排版可跟随 Obsidian；摘录与书目数据落在库文件中，而不是锁进封闭阅读 App。
 
 **文档语言：** [简体中文](#中文文档) · [English](#english-documentation) · [繁體中文](./README.zh-TW.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [Русский](./README.ru.md) · [العربية](./README.ar.md)
 
-> **核心阅读与摘录免费可用。少数进阶能力需付费解锁以支持持续开发；插件已迭代百余版，可放心长期使用！谢谢支持！**
+> **QQ 群**：967974195 · **教程视频**：[哔哩哔哩](https://space.bilibili.com/33138636) · [小红书](https://www.xiaohongshu.com/user/profile/5c9ad1ae000000001102ca65) · **教程文档**：[官网教程](https://obsidian-weave.xyz/#tutorials-reader) · **开发者邮箱**：tutaoyuan8@outlook.com
 
 ![Weave Reader — 在书页之间编织思想网络](./assets/readme/01-book-atmosphere.png)
 
@@ -21,6 +15,8 @@
 ![Weave Reader — 编织文本之间的思想网络](./assets/readme/03-thought-network.png)
 
 ![Weave Reader — 轻量阅读工作台](./assets/readme/04-reading-workbench.png)
+
+![Weave 插件系列 — Review / Reader / Incremental Reading](./assets/readme/05-series-trinity.png)
 
 ---
 
@@ -31,18 +27,14 @@
 | 概念 | 说明 |
 |------|------|
 | **书架** | 导入、封面、进度、搜索筛选、阅读状态；内容区主页 |
-| **摘录** | 高亮、想法与笔记写入 Markdown / Canvas / 牌组，并带书籍锚点 |
+| **摘录** | 高亮、想法与笔记写入 Markdown / Canvas / Excalidraw / 牌组，并带书籍锚点 |
 | **溯源** | 在书中段落与摘录笔记之间互相跳转 |
-
-它是 **Obsidian Weave 插件系列**中的阅读器（系列有且仅有三款：Weave Review、Weave Reader、Weave Incremental Reading），**可独立使用**，不强制安装 Weave Review。
-
-最低 Obsidian 版本：**1.8.7**。桌面端与移动端均可用。
 
 ---
 
 ### 基础体验与高级支持
 
-日常阅读、书架、**内容区主页（书架 / 笔记）**、摘录、**书籍数据页模板**、标注块正文回显、**双向溯源**、**自动记住上次阅读位置**，以及 **Note Definitions** 正文兼容均**免费可用**。高级支持解锁书架书单、横幅卡片 / 仅看封面、主页统计、摘录时间线、番茄计时、段落阅读尺、正文仓库双链、阅读器 AI 快捷指令等进阶能力。
+日常阅读、书架、**内容区主页（书架 / 笔记）**、书架书单、书架多视图（详情信息 / 横幅卡片 / 仅看封面）、摘录、**Canvas 脑图摘录**、**书籍数据页模板**、标注块正文回显、**双向溯源**、**自动记住上次阅读位置**，以及 **Note Definitions** 正文兼容均**免费可用**。高级支持解锁主页统计、摘录时间线、**Excalidraw 脑图摘录**、番茄计时、段落阅读尺、正文仓库双链、阅读器 AI 快捷指令等进阶能力。
 
 | 类别 | 能力 | 基础体验 | 高级支持 |
 | --- | --- | :---: | :---: |
@@ -54,18 +46,18 @@
 | | 阅读进度持久化、书架进度；自动记住上次阅读位置（本地缓存，与接着读钉点分开） | ✅ | ✅ |
 | **书架** | 我的书架：导入、封面、进度、搜索筛选、阅读状态 | ✅ | ✅ |
 | | 内容区书架主页（书架 / 笔记） | ✅ | ✅ |
-| | 主页「统计」页（最爱书、画像、完成足迹、阅读足迹与活动热力等） | 🔒 | ✅ |
-| | 书架多视图（跟随位置 / 阅读月历 / 卡片网格）、摘录统计 | ✅ | ✅ |
-| | 书架书单（含设为主页） | 🔒 | ✅ |
-| | 横幅卡片视图（横向封面、阅读状态与进度） | 🔒 | ✅ |
-| | 仅看封面视图（纯封面书墙） | 🔒 | ✅ |
+| | 主页「统计」页（最爱书、画像、完成足迹、阅读足迹与活动热力等；**首次使用起 3 天试用**） | 🔒 | ✅ |
+| | 书架多视图（跟随位置 / 阅读月历 / 详情信息）、摘录统计 | ✅ | ✅ |
+| | 书架书单（含设为主页） | ✅ | ✅ |
+| | 横幅卡片视图（横向封面、阅读状态与进度） | ✅ | ✅ |
+| | 仅看封面视图（纯封面书墙） | ✅ | ✅ |
 | **标注与摘录** | 五种高亮色、想法（`---div---`）、摘录与标注块正文回显 | ✅ | ✅ |
 | | 下划线 / 删除线 / 波浪线等样式标注 | ✅ | ✅ |
-| | 插画级荧光笔笔触（水彩填色与浓淡；经典矩形始终免费） | 🔒 | ✅ |
+| | 插画级荧光笔笔触（水彩填色与浓淡；经典矩形始终免费；**首次使用起 3 天试用**） | 🔒 | ✅ |
 | | 自动摘录（插入笔记 / 复制剪贴板） | ✅ | ✅ |
 | | 截图摘录（可翻页续截） | ✅ | ✅ |
 | | 摘录笔记汇总卡片列表（筛选、排序、定位原文） | ✅ | ✅ |
-| | 摘录笔记时间线（**当前书**，按日浏览） | 🔒 | ✅ |
+| | 摘录笔记时间线（**当前书**，按日浏览；**首次使用起 3 天试用**） | 🔒 | ✅ |
 | | 摘录批量选择、导出、删除 | ✅ | ✅ |
 | | 双向溯源（锚点跳转、笔记 ↔ 原书定位显示） | ✅ | ✅ |
 | | 脚注浮窗预览 | ✅ | ✅ |
@@ -75,8 +67,8 @@
 | | 正文仓库双链（按笔记文件名与别名匹配正文用词并点亮、单击打开） | 🔒 | ✅ |
 | **导航** | 当前页书签、书签目录与书签列表跳转 | ✅ | ✅ |
 | | 参考阅读点（手动记录 / 更新 / 跳转） | ✅ | ✅ |
-| | 阅读进度刻度条（刻度条 / 隐式线、章节节点、接着读标记） | 🔒 | ✅ |
-| | 侧边高亮标记（本章） | 🔒 | ✅ |
+| | 阅读进度刻度条（刻度条 / 隐式线、章节节点、接着读标记；**首次使用起 3 天试用**） | 🔒 | ✅ |
+| | 侧边高亮标记（本章；**首次使用起 3 天试用**） | 🔒 | ✅ |
 | | 目录侧栏全书地图密度条 | 🔒 | ✅ |
 | | 目录章节标记（重要 / 疑问 / 已掌握等） | 🔒 | ✅ |
 | | 阅读计划（生成 Weave 重要日程任务） | 🔒 | ✅ |
@@ -89,7 +81,8 @@
 | **导出与 API** | 书籍数据页模板（自定义每本书数据页布局） | ✅ | ✅ |
 | | 导出笔记模板与内置预设 | ✅ | ✅ |
 | | 导出当前章正文为 Markdown | ✅ | ✅ |
-| | Canvas 绑定与自动写入节点 | ✅ | ✅ |
+| | Canvas 脑图摘录（按书绑定 Canvas、自动写入节点；与 Excalidraw 互斥） | ✅ | ✅ |
+| | Excalidraw 脑图摘录（按书绑定绘图、自动卡片节点、正文回显；需安装 [Obsidian Excalidraw](https://github.com/zsviczian/obsidian-excalidraw-plugin)；**一年后降为基础功能**） | 🔒 | ✅ |
 | | 公开 API（当前章 / 指定 TOC 小节正文、本章或全书摘录笔记等） | ✅ | ✅ |
 | | 高级 Markdown 导出（章节正文高亮 + 批注脚注；全书 / 本章摘录笔记） | 🔒 | ✅ |
 | | 打包迁移本书（书籍副本 + Markdown 打包；正文 / 附件） | 🔒 | ✅ |
@@ -100,11 +93,13 @@
 | | 更重的分析仪表盘 | 解释：高级支持下的主页统计已覆盖常用回顾；不做仪表盘式堆砌，复杂指标可用 Dataview 等自建 | ❌ |
 | | PDF 阅读与摘录 | 解释：书架可导入 PDF，并用 Obsidian 原生打开；正文阅读与摘录交给 Obsidian 或更专业插件，推荐 [Pdf++](https://github.com/RyotaUshio/obsidian-pdf-plus) | ❌ |
 
-> 图例：✅ 已包含 · 🔒 需启用高级支持 · ❌ 暂不考虑
+> 图例：✅ 已包含 · 🔒 需启用高级支持 · ❌ 暂不考虑  
+> 标注「首次使用起 3 天试用」的 🔒 能力：自首次真正使用起算，试用期内可不激活高级支持即可体验。
 
 - **启用高级支持**：在阅读器设置中使用**阅读器独立激活码**；若已安装并激活 **Weave Review**，可继承授权。亦可使用 [Weave 系列激活码](https://obsidian-weave.xyz/#pricing)。条款见 [PREMIUM_TERMS.md](./PREMIUM_TERMS.md)。
 - **制卡 / 增量阅读**：不单独占用阅读器高级支持许可，但需安装 Weave Review（如适用）。
 - **阅读器 AI 快捷指令**：需启用阅读器高级支持（或继承 Weave Review 授权），并安装 Weave Review、自行配置 API Key；入口在阅读器，Weave AI 对话仍属 Review 侧高级支持。
+- **Excalidraw 脑图摘录**：需安装并启用 [Obsidian Excalidraw](https://github.com/zsviczian/obsidian-excalidraw-plugin)；当前属高级支持，**一年后降为基础功能**。**Canvas 脑图摘录仍免费**；同一时间只启用 Canvas 或 Excalidraw 其一。
 
 ### 与 Weave 系列
 
@@ -163,9 +158,9 @@
 
 ### 数据与隐私
 
-**建议同步（Vault）**：图书、Markdown 摘录、Canvas、Weave Review 牌组数据，以及默认 **`Weave Reader/`** 下的书籍数据页、封面与导出模板；若仍有残留机读态，也可一并同步 `.weave-epub-reader/library-state.json`。
+**建议同步（Vault）**：图书、Markdown 摘录、Canvas、Excalidraw 绘图、Weave Review 牌组数据，以及默认 `Weave Reader/` 下的书籍数据页、封面与导出模板；若仍有残留机读态，也可一并同步 `.weave-epub-reader/library-state.json`。
 
-**通常本地（插件目录）**：阅读缓存、索引、Canvas 绑定、参考阅读点、自动上次阅读位置等。多端优先同步 Vault。
+**通常本地（插件目录）**：阅读缓存、索引、Canvas / Excalidraw 绑定、参考阅读点、自动上次阅读位置等。多端优先同步 Vault。
 
 - 阅读、渲染、摘录与回链**默认本地**，不主动上传 Vault 内容。
 - **高级支持激活**可能访问许可证服务，见 [PRIVACY.md](./PRIVACY.md)。
@@ -179,7 +174,7 @@
 
 #### 1. 如何正确做阅读摘录？
 
-摘录须保存在你选择的 Markdown、Canvas 或牌组文件中；阅读器据此回显正文高亮。未按此保存的选区只会短暂闪一下。
+摘录须保存在你选择的 Markdown、Canvas、Excalidraw 或牌组文件中；阅读器据此回显正文高亮。未按此保存的选区只会短暂闪一下。Canvas 脑图摘录免费；Excalidraw 脑图摘录需安装 Excalidraw 插件，并启用高级支持（一年后降为基础功能）。
 
 #### 2. 必须安装 Weave Review 吗？
 
@@ -221,9 +216,9 @@
 
 ## English Documentation
 
-**Weave Reader** embeds reading into Obsidian’s knowledge workflow: immerse yourself in multi-format ebooks inside your vault; excerpts and thoughts can go into Markdown, Canvas, or the Weave memory system, with book anchors so notes and source text jump to each other. Typography can follow Obsidian; excerpt and bookshelf data live in your vault files—not locked inside a closed reading app.
+**Weave Reader** embeds reading into Obsidian’s knowledge workflow: immerse yourself in multi-format ebooks inside your vault; excerpts and thoughts can go into Markdown, Canvas, Excalidraw, or the Weave memory system, with book anchors so notes and source text jump to each other. Typography can follow Obsidian; excerpt and bookshelf data live in your vault files—not locked inside a closed reading app.
 
-> **Core reading and excerpting are free. A few advanced features require Premium to support ongoing development; the plugin has gone through 100+ releases and is ready for long-term use. Thanks for your support!**
+> **QQ group**: 967974195 · **Tutorial videos**: [Bilibili](https://space.bilibili.com/33138636) · [Xiaohongshu](https://www.xiaohongshu.com/user/profile/5c9ad1ae000000001102ca65) · **Docs**: [Tutorials](https://obsidian-weave.xyz/#tutorials-reader) · **Email**: tutaoyuan8@outlook.com
 
 ![Weave Reader — Between pages, weave your network of ideas](./assets/readme/en-01-book-atmosphere.png)
 
@@ -233,23 +228,21 @@
 
 ![Weave Reader — Lightweight reading workspace](./assets/readme/en-04-reading-workspace.png)
 
+![Weave Plugin Series — Review / Reader / Incremental Reading](./assets/readme/en-05-series-trinity.png)
+
 ### Overview
 
 | Concept | Meaning |
 |---------|---------|
 | **Bookshelf** | Import, covers, progress, search/filter, reading status; main-area homepage |
-| **Excerpt** | Highlights, thoughts, and notes saved into Markdown / Canvas / decks with book anchors |
+| **Excerpt** | Highlights, thoughts, and notes saved into Markdown / Canvas / Excalidraw / decks with book anchors |
 | **Trace** | Jump between the book passage and the note that holds the excerpt |
-
-It is a reader in the **Obsidian Weave plugin series** (exactly three plugins: Weave Review, Weave Reader, and Weave Incremental Reading). It works **standalone**—Weave Review is optional.
-
-Minimum Obsidian version: **1.8.7**. Desktop and mobile are supported.
 
 ---
 
 ### Essential experience and Premium support
 
-Daily reading, bookshelf, the **main-area homepage (Shelf / Notes)**, excerpts, **book data page templates**, callout-block in-body echo, **two-way tracing**, **auto last-reading position**, and **Note Definitions** body compatibility are **free**. Premium unlocks playlists, banner / covers-only views, homepage Stats, excerpt timelines, focus timer, paragraph reading ruler, body vault wikilinks, Reader AI shortcuts, and other advanced tools.
+Daily reading, bookshelf, the **main-area homepage (Shelf / Notes)**, bookshelf playlists, multiple bookshelf views (detail cards / banner cards / covers-only), excerpts, **Canvas mind-map excerpts**, **book data page templates**, callout-block in-body echo, **two-way tracing**, **auto last-reading position**, and **Note Definitions** body compatibility are **free**. Premium unlocks homepage Stats, excerpt timelines, **Excalidraw mind-map excerpts**, focus timer, paragraph reading ruler, body vault wikilinks, Reader AI shortcuts, and other advanced tools.
 
 | Category | Capability | Essential | Premium |
 | --- | --- | :---: | :---: |
@@ -261,18 +254,18 @@ Daily reading, bookshelf, the **main-area homepage (Shelf / Notes)**, excerpts, 
 | | Reading progress persistence, bookshelf progress; auto last-reading position (local cache, separate from the resume pin) | ✅ | ✅ |
 | **Bookshelf** | My bookshelf: import, covers, progress, search/filter, reading status | ✅ | ✅ |
 | | Main-area bookshelf homepage (Shelf / Notes) | ✅ | ✅ |
-| | Homepage Stats tab (favorite book, profile, finished timeline, reading footprint, activity heatmap) | 🔒 | ✅ |
-| | Bookshelf multiple views (follow location / reading calendar / card grid), excerpt stats | ✅ | ✅ |
-| | Bookshelf playlists (including set as home) | 🔒 | ✅ |
-| | Banner-card view (horizontal covers with status and progress) | 🔒 | ✅ |
-| | Covers-only view (cover wall) | 🔒 | ✅ |
+| | Homepage Stats tab (favorite book, profile, finished timeline, reading footprint, activity heatmap; **3-day trial from first use**) | 🔒 | ✅ |
+| | Bookshelf multiple views (follow location / reading calendar / detail cards), excerpt stats | ✅ | ✅ |
+| | Bookshelf playlists (including set as home) | ✅ | ✅ |
+| | Banner-card view (horizontal covers with status and progress) | ✅ | ✅ |
+| | Covers-only view (cover wall) | ✅ | ✅ |
 | **Annotations & excerpts** | Five highlight colors, thoughts (`---div---`), excerpts, and callout-block in-body echo | ✅ | ✅ |
 | | Underline / strikethrough / wavy underline styling | ✅ | ✅ |
-| | Illustration marker stroke (watercolor fill + intensity; classic rectangles stay free) | 🔒 | ✅ |
+| | Illustration marker stroke (watercolor fill + intensity; classic rectangles stay free; **3-day trial from first use**) | 🔒 | ✅ |
 | | Auto excerpt (insert into notes / copy to clipboard) | ✅ | ✅ |
 | | Screenshot excerpts (can continue across pages) | ✅ | ✅ |
 | | Excerpt card list (filter, sort, jump to source) | ✅ | ✅ |
-| | Excerpt timeline (**current book**, browse by day) | 🔒 | ✅ |
+| | Excerpt timeline (**current book**, browse by day; **3-day trial from first use**) | 🔒 | ✅ |
 | | Excerpt batch select, export, delete | ✅ | ✅ |
 | | Two-way tracing (anchor jumps, notes ↔ book location display) | ✅ | ✅ |
 | | Footnote hover preview | ✅ | ✅ |
@@ -282,8 +275,8 @@ Daily reading, bookshelf, the **main-area homepage (Shelf / Notes)**, excerpts, 
 | | Body vault wikilinks (match vault note names / aliases in chapter text, highlight, and open on click) | 🔒 | ✅ |
 | **Navigation** | Current-page bookmarks, bookmark folder, and bookmark list navigation | ✅ | ✅ |
 | | Reading reference points (record / update / jump) | ✅ | ✅ |
-| | Reading progress scale (dock / hairline, chapter nodes, resume pin) | 🔒 | ✅ |
-| | Chapter side highlight markers | 🔒 | ✅ |
+| | Reading progress scale (dock / hairline, chapter nodes, resume pin; **3-day trial from first use**) | 🔒 | ✅ |
+| | Chapter side highlight markers (**3-day trial from first use**) | 🔒 | ✅ |
 | | TOC sidebar book map density bar | 🔒 | ✅ |
 | | TOC chapter marks (important / question / mastered, etc.) | 🔒 | ✅ |
 | | Reading plan (dated tasks for Weave Important Schedule) | 🔒 | ✅ |
@@ -296,7 +289,8 @@ Daily reading, bookshelf, the **main-area homepage (Shelf / Notes)**, excerpts, 
 | **Export & API** | Book data page templates (customize each book’s data-page layout) | ✅ | ✅ |
 | | Excerpt export templates and built-in presets | ✅ | ✅ |
 | | Export current chapter body to Markdown | ✅ | ✅ |
-| | Canvas binding and automatic node creation | ✅ | ✅ |
+| | Canvas mind-map excerpts (per-book Canvas binding and automatic nodes; mutually exclusive with Excalidraw) | ✅ | ✅ |
+| | Excalidraw mind-map excerpts (per-book drawing binding, automatic card nodes, in-body echo; requires [Obsidian Excalidraw](https://github.com/zsviczian/obsidian-excalidraw-plugin); **reclassified as a core feature after one year**) | 🔒 | ✅ |
 | | Public API (current chapter / TOC section body, chapter or whole-book excerpt notes, etc.) | ✅ | ✅ |
 | | Advanced Markdown export (chapter text with highlights + annotation footnotes; whole-book / chapter excerpt notes) | 🔒 | ✅ |
 | | Pack book for migration (book copy + Markdown pack; Content / Attachments) | 🔒 | ✅ |
@@ -307,11 +301,13 @@ Daily reading, bookshelf, the **main-area homepage (Shelf / Notes)**, excerpts, 
 | | Heavier analytics dashboards | Note: Premium homepage Stats already cover common reviews; no dashboard pile-on—build richer metrics with Dataview when needed | ❌ |
 | | PDF reading & excerpting | Note: the bookshelf can import PDFs and open them with Obsidian; leave body reading/excerpting to Obsidian or a dedicated plugin such as [Pdf++](https://github.com/RyotaUshio/obsidian-pdf-plus) | ❌ |
 
-> Legend: ✅ included · 🔒 requires Premium support · ❌ not planned
+> Legend: ✅ included · 🔒 requires Premium support · ❌ not planned  
+> Rows marked **3-day trial from first use** under 🔒 can be tried without Premium activation; the clock starts on first real use.
 
 - **Enable Premium support**: Reader standalone activation code in reader settings; if an activated **Weave Review** is installed, authorization can be inherited. Reader Premium is also included in the [Weave series activation code](https://obsidian-weave.xyz/#pricing). Terms: [PREMIUM_TERMS.md](./PREMIUM_TERMS.md).
 - **Card making / incremental reading**: do not consume a separate reader Premium license, but require Weave Review where applicable.
 - **Reader AI shortcuts**: require Reader Premium (or an inherited Weave Review license), plus Weave Review with your own API key; entry is in the reader, while Weave AI chat remains Premium on the Review side.
+- **Excalidraw mind-map excerpts**: require [Obsidian Excalidraw](https://github.com/zsviczian/obsidian-excalidraw-plugin) installed and enabled; currently Premium, **reclassified as a core feature after one year**. **Canvas mind-map excerpts remain free**; only one of Canvas or Excalidraw is active at a time.
 
 ### Weave family
 
@@ -361,7 +357,7 @@ See: [Weave integration](https://obsidian-weave.xyz/tutorials.html#reader-weave-
 
 1. Enable the plugin, open the **bookshelf**, then import or open a book from your vault.
 2. Create or open a Markdown file and place the cursor where excerpts should go; turn on **Auto excerpt**. Select text to create highlights, excerpts, or bookmarks.
-3. Click a highlight in the book to jump to its source note; in the Markdown / Canvas that holds the excerpt, click the book icon to return to the passage.
+3. Click a highlight in the book to jump to its source note; in the Markdown / Canvas / Excalidraw that holds the excerpt, click the book icon (or the card’s source link) to return to the passage.
 4. Reader menu → **Help** → **Tutorial** for the in-app guide.
 
 More detail: [Intro tutorials](https://obsidian-weave.xyz/tutorials.html#reader-welcome).
@@ -370,9 +366,9 @@ More detail: [Intro tutorials](https://obsidian-weave.xyz/tutorials.html#reader-
 
 ### Data and privacy
 
-**Good to sync (in the vault)**: book files, Markdown excerpts, Canvas, Weave Review deck data, and the default **`Weave Reader/`** folder (book data pages, covers, export templates); also sync residual `.weave-epub-reader/library-state.json` if present.
+**Good to sync (in the vault)**: book files, Markdown excerpts, Canvas, Excalidraw drawings, Weave Review deck data, and the default `Weave Reader/` folder (book data pages, covers, export templates); also sync residual `.weave-epub-reader/library-state.json` if present.
 
-**Usually local (plugin folder)**: reader cache, indexes, Canvas bindings, reference reading points, and auto last-reading positions. Prefer syncing vault content across devices.
+**Usually local (plugin folder)**: reader cache, indexes, Canvas / Excalidraw bindings, reference reading points, and auto last-reading positions. Prefer syncing vault content across devices.
 
 - Reading, rendering, excerpting, and backlinks are **local by default**; vault content is not uploaded proactively.
 - **Premium activation** may contact the license service. See [PRIVACY.md](./PRIVACY.md).
@@ -386,7 +382,7 @@ See: [Settings & sync](https://obsidian-weave.xyz/tutorials.html#reader-settings
 
 #### 1. How do I capture reading excerpts correctly?
 
-Excerpts must be stored in Markdown, Canvas, or Weave deck files you choose. The reader aggregates those source links and renders highlights in the book. Selections that are not saved this way only flash briefly.
+Excerpts must be stored in Markdown, Canvas, Excalidraw, or Weave deck files you choose. The reader aggregates those source links and renders highlights in the book. Selections that are not saved this way only flash briefly. Canvas mind-map excerpts are free; Excalidraw mind-map excerpts require the Excalidraw plugin and Premium (reclassified as a core feature after one year).
 
 #### 2. Do I need Weave Review?
 

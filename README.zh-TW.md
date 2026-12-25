@@ -10,7 +10,7 @@
 
 [简体中文](./README.md#中文文档) · [English](./README.md#english-documentation) · [繁體中文](./README.zh-TW.md)
 
-> **核心閱讀與摘錄免費可用。少數進階能力需付費解鎖以支持持續開發；外掛已迭代百餘版，可放心長期使用！謝謝支持！**
+> **QQ 群**：967974195 · **教程影片**：[哔哩哔哩](https://space.bilibili.com/33138636) · [小紅書](https://www.xiaohongshu.com/user/profile/5c9ad1ae000000001102ca65) · **教程文件**：[官網教程](https://obsidian-weave.xyz/#tutorials-reader) · **開發者郵箱**：tutaoyuan8@outlook.com
 
 ![Weave Reader — 在書頁之間編織思想網絡](./assets/readme/01-book-atmosphere.png)
 
