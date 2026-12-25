@@ -10,7 +10,7 @@
 
 [简体中文](./README.md#中文文档) · [English](./README.md#english-documentation) · [한국어](./README.ko.md)
 
-> **핵심 읽기와 발췌 기능은 무료입니다. 일부 고급 기능은 지속 개발 지원을 위해 Premium이 필요합니다. 플러그인은 100회 이상 업데이트되었으며 장기 사용에 적합합니다. 지원에 감사드립니다!**
+> **QQ 群**：967974195 · **教程视频**：[哔哩哔哩](https://space.bilibili.com/33138636) · [小红书](https://www.xiaohongshu.com/user/profile/5c9ad1ae000000001102ca65) · **教程文档**：[官网教程](https://obsidian-weave.xyz/#tutorials-reader) · **开发者邮箱**：tutaoyuan8@outlook.com
 
 ![Weave Reader — 책장 사이에서 생각의 네트워크를 엮다](./assets/readme/01-book-atmosphere.png)
 

@@ -10,7 +10,7 @@
 
 [简体中文](./README.md#中文文档) · [English](./README.md#english-documentation) · [العربية](./README.ar.md)
 
-> **القراءة والاقتباسات الأساسية مجانية. بعض الميزات المتقدمة تتطلب Premium لدعم التطوير المستمر؛ المكوّن مرّ بأكثر من 100 إصدار ويمكن الاعتماد عليه طويلًا. شكرًا لدعمكم!**
+> **QQ 群**：967974195 · **教程视频**：[哔哩哔哩](https://space.bilibili.com/33138636) · [小红书](https://www.xiaohongshu.com/user/profile/5c9ad1ae000000001102ca65) · **教程文档**：[官网教程](https://obsidian-weave.xyz/#tutorials-reader) · **开发者邮箱**：tutaoyuan8@outlook.com
 
 ![Weave Reader — weaving a network of thoughts between pages](./assets/readme/01-book-atmosphere.png)
 
